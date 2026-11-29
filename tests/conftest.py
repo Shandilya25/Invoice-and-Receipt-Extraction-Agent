@@ -6,7 +6,6 @@ import pytest
 
 from core.schema import RawExtraction
 from core.validate import DocumentContext, ValidationConfig
-
 # Malaysian-style receipt (SROIE layout): GST 6% added on top of the subtotal.
 MYR_RECEIPT_TEXT = """\
 MAJU STATIONERY SDN BHD
