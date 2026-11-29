@@ -12,7 +12,6 @@ from core.store import Store
 def tool_call(call_id, name, args):
     return NS(id=call_id, function=NS(name=name, arguments=json.dumps(args)))
 
-
 def reply(content=None, tool_calls=None):
     return NS(content=content, tool_calls=tool_calls)
 
